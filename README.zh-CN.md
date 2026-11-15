@@ -68,7 +68,6 @@ KMERIA 直接从 reads 出发，不依赖比对结果：统计每个样本的 k-
 - [其他工具](#misc)
 - [常见问题](#faq)
 - [更新记录](#updates)
-- [第三方软件](#third-party)
 - [联系方式](#contact)
 - [引用](#citation)
 
