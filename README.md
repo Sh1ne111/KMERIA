@@ -67,7 +67,6 @@ KMERIA works from the reads instead of a read alignment. It counts k-mers in eac
 - [Miscellaneous tools](#misc)
 - [FAQ](#faq)
 - [Recent updates](#updates)
-- [Third-party software](#third-party)
 - [Contact](#contact)
 - [Citation](#citation)
 
@@ -310,14 +309,6 @@ More questions? Search or open an [issue](https://github.com/Sh1ne111/KMERIA/iss
   - Updated the association step to use our newly implemented Association tool **bimbamAsso**
 
 * KMERIA Version 1.0.1 (2024.10.14) is no longer be maintained
-
-## <a name="third-party"></a> Third-party software
-
-KMERIA ships the following tools in `external_tools/`. If your analysis uses them, please cite them as well:
-
-- **KMC** (k-mer counting): Kokot M, Długosz M, Deorowicz S. KMC 3: counting and manipulating k-mer statistics. *Bioinformatics* 33, 2759–2761 (2017).
-- **GEMMA** (mixed-model association): Zhou X, Stephens M. Genome-wide efficient mixed-model analysis for association studies. *Nature Genetics* 44, 821–824 (2012).
-- **PLINK**: Chang CC *et al.* Second-generation PLINK: rising to the challenge of larger and richer datasets. *GigaScience* 4, 7 (2015).
 
 ## <a name="contact"></a> Contact
 
